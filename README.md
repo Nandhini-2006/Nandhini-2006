@@ -1,61 +1,28 @@
-<div align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=nandhini-2006"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=nandhini-2006&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182335285%3Fu%3D6d050ec0d285913d4d9db00e488c0d6144866ea3%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=nandhini-2006&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182335285%3Fu%3D6d050ec0d285913d4d9db00e488c0d6144866ea3%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of NANDHINI N's projects" />
+</picture></a>
 
-<img src="https://user-images.githubusercontent.com/74038190/213760677-e45ca5f7-d1aa-4c2c-91e0-573819287304.gif" width="260">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=nandhini-2006&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=nandhini-2006&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+</picture>
 
-<br>
+<a href="https://github.com/nandhini-2006">GitHub</a>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=32&duration=2500&pause=800&color=FFFFFF&center=true&vCenter=true&width=600&height=55&lines=Nandhini+N" alt="Name Typing" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=nandhini-2006&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=nandhini-2006&mode=dark&v=2026-11-11" width="100%" alt="About NANDHINI N: Python Developer | RAP Hackathon Runner-Up | Pre-Final Year | Oracle Certified S21" />
+</picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=1000&color=999999&center=true&vCenter=true&width=700&lines=Java+%7C+Spring+Boot+%7C+React;Cloud+%26+Microservices+on+GCP%2FAWS;Exploring+LLMs+%2B+MCP+%2B+Ollama" alt="Typing SVG" />
+### Up close
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/nandhini-n-0465a1320/)
-[![Gmail](https://img.shields.io/badge/Email-000000?style=flat-square&logo=gmail&logoColor=white)](mailto:nandhini.2023n@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/NANDHINI_2006/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=googlechrome&logoColor=white)](#)
+<a href="https://github.com/Nandhini-2006/resolver"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=nandhini-2006&i=0&r=resolver&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=nandhini-2006&i=0&r=resolver&mode=dark&v=2026-11-11" width="49%" alt="resolver: AWS Error Resolver — Fine-Tuned Qwen2.5-3B model that analyzes AWS errors, identifies probable root causes, and generates practical remediation steps through a FastAPI API." /></picture></a> <a href="https://wildlife-weld.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=nandhini-2006&i=1&r=wildlife&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=nandhini-2006&i=1&r=wildlife&mode=dark&v=2026-11-11" width="49%" alt="wildlife: A real-world object detection system that identifies ten animal (and human) classes in photographs using RT-DETR (Real-Time Detection Transformer). " /></picture></a>
+<a href="https://github.com/Nandhini-2006/Iris"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=nandhini-2006&i=2&r=Iris&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=nandhini-2006&i=2&r=Iris&mode=dark&v=2026-11-11" width="49%" alt="Iris: A multi-agent code debugger. Submit code and an error; Iris finds what is wrong, proposes a fix, and checks the fix by actually running it." /></picture></a> <a href="https://github.com/Nandhini-2006/CleverCoders"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=nandhini-2006&i=3&r=CleverCoders&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=nandhini-2006&i=3&r=CleverCoders&mode=dark&v=2026-11-11" width="49%" alt="CleverCoders: An agentic document question-answering system that provides grounded, evidence-based answers from PDF documents using controlled document tools, information-gain-based action selection, and a strict execution budget." /></picture></a>
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=nandhini-2006&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=nandhini-2006&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-## About
-
-Engineering student focused on full-stack development, cloud infrastructure, and applied AI. Currently working with large language models, local inference through Ollama, and the Model Context Protocol. Comfortable across the stack — from embedded C to distributed microservices on GCP and AWS.
-<div align="center">
-</div>
-
-## Tech Stack
-
-<div align="center">
-
-<marquee behavior="scroll" direction="left" scrollamount="6" style="padding: 12px 0;">
-<img src="https://skillicons.dev/icons?i=java,python,c,js,ts,react,mysql,spring,firebase,linux,git,github,gcp,aws,mongodb&theme=dark" alt="skills" height="48">&nbsp;&nbsp;
-</marquee>
-
-
-
-</div>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:333333&height=40&section=header&animation=fadeIn" width="100%"/>
-</div>
-
-## LeetCode
-
-<div align="center">
-
-<img src="https://leetcard.jacoblin.cool/NANDHINI_2006?ext=heatmap&font=JetBrains+Mono&theme=dark" alt="LeetCode stats" width="85%"/>
-
-[![View Full Profile](https://img.shields.io/badge/View_Full_LeetCode_Profile-000000?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/NANDHINI_2006/)
-
-</div>
-
-
-
-
-
-
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=YOUR-GITHUB-USERNAME&style=flat-square&color=000000&label=Profile+Views" alt="profile views"/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:333333,100:000000&height=100&section=footer" width="100%"/>
-
-</div>
+<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=nandhini-2006">GitSkins</a></sub>
